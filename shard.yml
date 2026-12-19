@@ -1,0 +1,13 @@
+name: freight_ai_readiness
+version: 1.0.0
+authors:
+  - Scott Elliott <scott@exspeedite.com>
+
+description: |
+  Zero-dependency freight transportation AI readiness scoring and carrier
+  detention/dispatch ROI modeling by Strong Tower Consulting, LLC
+  (https://strongtoweronline.com/ai-consulting).
+
+crystal: ">= 1.10.0"
+
+license: MIT
